@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | WebX</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-start: #0a0e27;
+      --bg-mid: #1a1f3a;
+      --bg-end: #2d3250;
+      --card-bg: rgba(255, 255, 255, 0.03);
+      --card-border: rgba(139, 92, 246, 0.15);
+      --text-main: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #a78bfa;
+      --accent-glow: rgba(167, 139, 250, 0.3);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(135deg, var(--bg-start) 0%, var(--bg-mid) 50%, var(--bg-end) 100%);
+      color: var(--text-main);
+      line-height: 1.8;
+      padding: 32px 24px;
+      min-height: 100vh;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(167, 139, 250, 0.08) 0%, transparent 70%);
+      animation: float 20s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0) rotate(0deg); }
+      33% { transform: translate(30px, -30px) rotate(5deg); }
+      66% { transform: translate(-20px, 20px) rotate(-5deg); }
+    }
+
+    .wrapper {
+      max-width: 900px;
+      margin: auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 32px;
+      padding: 48px;
+      backdrop-filter: blur(20px) saturate(180%);
+      box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.3),
+        0 0 0 1px rgba(255, 255, 255, 0.05) inset,
+        0 2px 4px rgba(167, 139, 250, 0.1);
+      transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .card:hover {
+      border-color: rgba(167, 139, 250, 0.3);
+      box-shadow: 
+        0 12px 48px rgba(0, 0, 0, 0.4),
+        0 0 0 1px rgba(255, 255, 255, 0.08) inset,
+        0 0 40px rgba(167, 139, 250, 0.15);
+      transform: translateY(-2px);
+    }
+
+    header {
+      margin-bottom: 40px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid rgba(167, 139, 250, 0.1);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      background: linear-gradient(135deg, #f1f5f9 0%, #a78bfa 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 12px;
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      font-weight: 500;
+      animation: fadeInUp 0.8s ease-out 0.1s backwards;
+    }
+
+    section {
+      margin-top: 32px;
+      padding: 20px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.01);
+      transition: all 0.4s ease;
+      animation: fadeInUp 0.8s ease-out backwards;
+    }
+
+    section:nth-child(2) { animation-delay: 0.2s; }
+    section:nth-child(3) { animation-delay: 0.3s; }
+    section:nth-child(4) { animation-delay: 0.4s; }
+    section:nth-child(5) { animation-delay: 0.5s; }
+    section:nth-child(6) { animation-delay: 0.6s; }
+    section:nth-child(7) { animation-delay: 0.7s; }
+    section:nth-child(8) { animation-delay: 0.8s; }
+    section:nth-child(9) { animation-delay: 0.9s; }
+
+    section:hover {
+      background: rgba(167, 139, 250, 0.04);
+      transform: translateX(4px);
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      text-shadow: 0 0 20px var(--accent-glow);
+    }
+
+    h2::before {
+      content: '';
+      width: 4px;
+      height: 20px;
+      background: linear-gradient(180deg, var(--accent) 0%, transparent 100%);
+      border-radius: 2px;
+      box-shadow: 0 0 10px var(--accent-glow);
+    }
+
+    p {
+      margin-bottom: 14px;
+      color: var(--text-main);
+      font-size: 0.98rem;
+      transition: color 0.3s ease;
+    }
+
+    section:hover p {
+      color: #ffffff;
+    }
+
+    footer {
+      margin-top: 56px;
+      padding-top: 32px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-top: 1px solid rgba(167, 139, 250, 0.1);
+      animation: fadeInUp 1s ease-out 1s backwards;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      position: relative;
+      transition: all 0.3s ease;
+      font-weight: 500;
+    }
+
+    a::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent), transparent);
+      transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    a:hover {
+      color: #c4b5fd;
+      text-shadow: 0 0 8px var(--accent-glow);
+    }
+
+    a:hover::after {
+      width: 100%;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 20px 16px;
+      }
+
+      .card {
+        padding: 32px 24px;
+        border-radius: 24px;
+      }
+
+      h1 {
+        font-size: 2rem;
+      }
+
+      section {
+        padding: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrapper">
+    <div class="card">
+      <header>
+        <h1>Privacy Policy</h1>
+        <div class="subtitle">Last updated: January 2, 2026</div>
+      </header>
+
+      <p>
+        At WebX, we prioritize your privacy. This document explains how we handle information when you use our application.
+      </p>
+
+      <section>
+        <h2>1. Information Collection</h2>
+        <p>WebX does not collect, store, or transmit personal information to its own servers.</p>
+        <p>Data entered on websites is processed directly by those websites and remains subject to their privacy policies.</p>
+      </section>
+
+      <section>
+        <h2>2. Advertising</h2>
+        <p>WebX uses Google AdMob to display advertisements. AdMob may collect limited device and usage data in accordance with Google's Privacy Policy.</p>
+        <p>WebX does not access or control this data.</p>
+      </section>
+
+      <section>
+        <h2>3. Browsing Data</h2>
+        <p>Browsing data is handled locally by the Android WebView component. WebX does not operate external servers for browsing activity.</p>
+      </section>
+
+      <section>
+        <h2>4. Third-Party Content</h2>
+        <p>WebX provides access to third-party websites and games. WebX does not host or manage third-party content.</p>
+      </section>
+
+      <section>
+        <h2>5. Data Security</h2>
+        <p>All network communication occurs directly between your device and the websites you visit.</p>
+      </section>
+
+      <section>
+        <h2>6. Children's Privacy</h2>
+        <p>WebX is not intended for children under the age of 13.</p>
+      </section>
+
+      <section>
+        <h2>7. Policy Updates</h2>
+        <p>This policy may be updated periodically. Updates will be published on this page.</p>
+      </section>
+
+      <section>
+        <h2>8. Contact</h2>
+        <p>Email: <a href="mailto:yourmail@example.com">yourmail@example.com</a></p>
+      </section>
+
+      <footer>
+        © 2026 WebX
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
